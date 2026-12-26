@@ -12,7 +12,7 @@
 [![Github Badge](http://img.shields.io/badge/-Github-black?style=flat-square&logo=github&link=https://github.com/Song-Jihan)](https://github.com/Song-Jihan)
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/%EC%A7%80%ED%95%9C-%EC%86%A1-b01334308/)]([https://www.linkedin.com/in/seong-yun-byeon-8183a8113/](https://www.linkedin.com/in/%EC%A7%80%ED%95%9C-%EC%86%A1-b01334308/))
 
-![Velog GitHub stats](https://velog-github-badge.vercel.app/badge/songjihan)
+[![Velog stats](https://poststatview.60jong.dev/api/v2/velog-stat/view?username=songjihan&theme=github-dark)](https://velog.io/@songjihan/posts)
 
 </div>
 
@@ -164,6 +164,13 @@ URL에서 본문·메타데이터·JSON-LD를 수집하고, AI 진단 결과와 
 
 [연수 소개](https://www.etnews.com/20260825000344)
 · [교내 인터뷰](https://swuniv.kyonggi.ac.kr/community/boardDetail?seq=1734&nowPage=1&searchType=title&searchText=%EC%86%A1%EC%A7%80%ED%95%9C#none)
+
+### 경기대학교 SWAT 봉사단 11기 — SW·AI 교육 봉사
+
+> **2026 | 주강사·보조강사**
+
+- 초·중·고등학생 대상 자율주행 로봇, 센서 및 Python·AI 실습 교육
+- 학생의 눈높이에 맞춘 기술 설명, 실습 환경 지원 및 코드 디버깅 지도
 
 ---
 
